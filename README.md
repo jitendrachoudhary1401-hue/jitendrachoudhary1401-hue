@@ -104,6 +104,18 @@ class Jitendra:
 
 ---
 
+## 🐍 &nbsp; Contribution Trail
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/jitendrachoudhary1401-hue/jitendrachoudhary1401-hue/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%"/>
+
+<sub>The snake animation is generated automatically by a GitHub Actions workflow. The first run may take a minute after the workflow is enabled.</sub>
+
+</div>
+
+---
+
 ## 📊 &nbsp; GitHub Analytics
 
 <div align="center">
