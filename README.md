@@ -1,108 +1,160 @@
-# 💫 About Me
+<!-- ═══════════════════════════════════════════════════════════════
+     JITENDRA CHOUDHARY • GITHUB PROFILE
+     Theme: Dark / Cyber / Neon
+     ═══════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:09090F,35:15102B,70:102A43,100:00D9FF&text=JITENDRA%20CHOUDHARY&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=THINK%20%E2%80%A2%20BUILD%20%E2%80%A2%20INNOVATE&descSize=16&descAlignY=58&animation=twinkling&stroke=00D9FF&strokeWidth=1" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=700&lines=AI+%26+ML+Engineering+Student;Full-Stack+Developer+%7C+Problem+Solver;Turning+ideas+into+real-world+products;Learning.+Building.+Improving.+Repeating." alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=jitendrachoudhary1401-hue&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/jitendrachoudhary1401-hue?style=for-the-badge&color=7B61FF&label=FOLLOWERS" alt="GitHub followers"/>
+
+<br/><br/>
+
+<a href="mailto:jitendrachoudhary1401@gmail.com"><img src="https://img.shields.io/badge/CONTACT-00D9FF?style=for-the-badge&logo=gmail&logoColor=black" /></a>
+<a href="https://github.com/jitendrachoudhary1401-hue?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-7B61FF?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+</div>
+
+---
+
+## 🧑‍💻 &nbsp; About Me
+
+<img align="right" width="155" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding animation"/>
+
+Hey! I'm **Jitendra Choudhary**, a second-year Computer Science Engineering student specialising in **Artificial Intelligence & Machine Learning** at Lokmanya Tilak College of Engineering, Navi Mumbai.
+
+I love exploring technology, experimenting with ideas and building applications that solve practical problems.
+
+I don't want to just learn how technology works — I want to understand how to use it to create something meaningful.
+
+```python
+class Jitendra:
+    def __init__(self):
+        self.role = "Engineering Student"
+        self.focus = ["AI/ML", "Full-Stack Development"]
+        self.interests = ["Building Products", "Problem Solving"]
+        self.current_mode = "Always Learning"
+
+    def motto(self):
+        return "Think. Build. Learn. Repeat."
+```
+
+<br clear="right"/>
+
+---
+
+## ⚡ &nbsp; Tech Arsenal
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,ts&theme=dark" alt="Programming languages"/>
+
+### Frontend & Backend
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,fastapi&theme=dark" alt="Web development technologies"/>
+
+### Database, Cloud & Tools
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,postgres,git,github,vercel,linux,vscode&theme=dark" alt="Tools and platforms"/>
+
+</div>
+
+---
+
+## 🚀 &nbsp; Featured Builds
+
+<div align="center">
+
+<a href="https://github.com/jitendrachoudhary1401-hue/Plan_Hogaya">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jitendrachoudhary1401-hue&repo=Plan_Hogaya&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+</a>
+<a href="https://github.com/jitendrachoudhary1401-hue/SIH-Solution">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jitendrachoudhary1401-hue&repo=SIH-Solution&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+</a>
+<a href="https://github.com/jitendrachoudhary1401-hue/Parakh">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jitendrachoudhary1401-hue&repo=Parakh&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+</a>
+<a href="https://github.com/jitendrachoudhary1401-hue/CampusCare-System">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jitendrachoudhary1401-hue&repo=CampusCare-System&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
+</a>
+
+</div>
+
+| Project | What it explores |
+|:--|:--|
+| ✈️ [Plan_Hogaya](https://github.com/jitendrachoudhary1401-hue/Plan_Hogaya) | Connected travel planning and disruption recovery |
+| 🏛️ [OneCase / SIH-Solution](https://github.com/jitendrachoudhary1401-hue/SIH-Solution) | Institutional complaint coordination and case tracking |
+| 🔎 [PARAKH](https://github.com/jitendrachoudhary1401-hue/Parakh) | AI-assisted product label compliance |
+| 🏫 [CampusCare](https://github.com/jitendrachoudhary1401-hue/CampusCare-System) | Role-based campus complaint management |
+| 🏠 [Price Predictor](https://github.com/jitendrachoudhary1401-hue/Price-predictor) | Machine-learning house price prediction |
+| 🐾 [RescuePaw](https://github.com/jitendrachoudhary1401-hue/RescuePaw) | Animal rescue reporting and support platform |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Hi,%20I'm%20Jitendra!%20👋&fontSize=50&animation=fadeIn" />
-</p>
-
-### 🎓 AI & ML Student | 🚀 Aspiring AI Developer & Startup Founder
-
-Hi there, I'm **Jitendra Choudhary**! I'm a **2nd-year B.Tech student in Artificial Intelligence & Machine Learning** at *Lokmanya Tilak College of Engineering*. I enjoy learning new technologies every day and am passionate about building AI-powered applications that solve real-world problems. 
-
-I have a strong interest in **Artificial Intelligence, Web Development, Security, and UI/UX Design**. I enjoy turning ideas into practical applications, participating in hackathons, and collaborating on projects that create meaningful impact. 
-
----
-
-### 🛠️ Tech Stack & Tools
-
-#### 💻 Languages
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-</p>
-
-#### 🌐 Web Development
-<p align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
-
-#### ⚙️ Tools & OS
-<p align="left">
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
+  <a href="https://github.com/jitendrachoudhary1401-hue?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+  </a>
 </p>
 
 ---
 
-### 🚀 Projects
+## 📊 &nbsp; GitHub Analytics
 
-*   🐾 **RescuePaw** – A web application designed to help people report injured or stray animals. Users can share their live or manual location to enable faster rescue efforts. It also features a portal for animal food donations and locating nearby pet food stores. 
-    *   *Tech Stack:* TypeScript, Python, C++, HTML, CSS, React, Next.js
-    *   *Status:* ✅ Completed *(Currently seeking NGO support for deployment)*
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jitendrachoudhary1401-hue&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7B61FF&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jitendrachoudhary1401-hue&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" />
 
-### 📈 What I'm Up To
+<br/><br/>
 
-*   🌱 **Currently Learning:** Data Structures & Algorithms, AI & ML, System Design, AI Agents, Deployment & DevOps, and Competitive Programming.
-*   👯 **Looking to Collaborate On:** AI/ML Projects, Open Source Contributions, Startup Ideas, Hackathons, and Innovative Web Applications.
-*   🤝 **Looking for Help With:** AI Agent Development, System Design, Application Deployment, Competitive Programming, and Scalable Architecture.
-*   💬 **Ask Me About:** Artificial Intelligence, Hackathons, Python & TypeScript, React & Next.js, Web Dev, and Problem Solving.
+<img width="75%" src="https://streak-stats.demolab.com?user=jitendrachoudhary1401-hue&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF" />
 
----
+<br/><br/>
 
-### 🏆 Achievements & 🎯 Goals
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jitendrachoudhary1401-hue&bg_color=0D1117&color=00D9FF&line=7B61FF&point=FFFFFF&area=true&hide_border=true" />
 
-**Achievements:**
-*   📜 Earned **3+ technical certifications**.
-*   🌍 Received a certificate from an **international hackathon**.
-*   🤝 Contributed to collaborative software projects.
-*   💡 Active participant in hackathons and project-based learning.
-
-**Goals:**
-*   Become a skilled **AI Developer** & build impactful AI products.
-*   Contribute heavily to Open Source and launch my own startup.
+</div>
 
 ---
 
-### ⚡ Fun Facts
+## 🧠 &nbsp; Currently In Progress
 
-*   🎮 I'm a massive gamer at heart.
-*   🌙 Most of my best projects and ideas are built **after 12 AM**.
-*   ➗ I genuinely enjoy solving complex mathematical problems.
-*   🚀 I am always excited to dive into and explore new technologies.
+<div align="center">
 
----
+| Exploring | Building | Improving |
+|:---:|:---:|:---:|
+| Artificial Intelligence | Real-world applications | Problem solving |
+| Machine Learning | Full-stack projects | System design |
+| AI Agents | Hackathon ideas | DSA & algorithms |
+| Backend Architecture | Developer tools | Clean code |
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jitendrachoudhary1401-hue&show_icons=true&theme=radical&count_private=true" alt="Jitendra's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jitendrachoudhary1401-hue&theme=radical" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jitendrachoudhary1401-hue&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+</div>
 
 ---
 
-> *"I believe the best way to learn is by building real projects, collaborating with others, and continuously challenging myself."* 🚀
+## 🌐 &nbsp; Let's Connect
 
-### 🌐 Let's Connect!
+<div align="center">
 
-<p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:jitendrachoudhary1401@gmail.com" target="blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<a href="mailto:jitendrachoudhary1401@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/jitendrachoudhary1401-hue"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+<br/><br/>
+
+**Open to learning, collaborating and building interesting things together.**
+
+<br/>
+
+<em>"Great things are built one line of code at a time."</em>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:00D9FF,45:102A43,100:09090F" />
+
+</div>
+
+<!-- End of profile README -->
